@@ -1,0 +1,5 @@
+pip install opencv-python
+pip install pyyaml
+pip install fastapi 
+pip install uvicorn
+

@@ -1,0 +1,11 @@
+1) curl -X GET http://localhost:8000/hand-detection/health-check
+
+2) curl -X POST http://localhost:8000/hand-detection/hand-check
+
+3) curl -X POST http://localhost:8000/hand-detection/hand-image \
+-H "Content-Type: application/json" \
+-d '{
+    "save_image_path": "saved_images",
+    "image_name": "test_01",
+    "image_extension": "png"
+}'
